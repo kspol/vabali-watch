@@ -30,5 +30,5 @@ jobs:
           BOOKING_URL: ${{ secrets.BOOKING_URL }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           PEOPLE: "2"
-          WATCH_PERIOD: ${{ github.event.inputs.period || 'morning' }}
+          WATCH_PERIODS: ${{ github.event.inputs.period || 'morning,midday' }}
         run: python vabali_check.py
